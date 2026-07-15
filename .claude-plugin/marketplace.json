@@ -1,0 +1,15 @@
+{
+  "name": "stratdes-skills",
+  "description": "Skills for specifying and implementing project management tickets end-to-end.",
+  "owner": {
+    "name": "Alex Hernández",
+    "email": "info@alexhernandez.info"
+  },
+  "plugins": [
+    {
+      "name": "skills",
+      "source": "./",
+      "description": "Skills for specifying and implementing project management tickets end-to-end: spec-writer drafts epics/stories/tasks for Jira, Linear, GitHub Issues, and more; task-implementer takes a ticket link and implements it into an open PR."
+    }
+  ]
+}
